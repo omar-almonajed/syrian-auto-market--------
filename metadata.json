@@ -1,0 +1,6 @@
+{
+  "name": "Syrian Auto Market - السوق السوري للسيارات",
+  "description": "Bilingual Arabic/English Online Car Marketplace and Parts Platform for Syria with an integrated AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
